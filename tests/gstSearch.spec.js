@@ -11,13 +11,13 @@ test('Search GST and by name, and save results', async ({ page }) => {
 
     await gstPage.goto();
 
-    // 🔹 Search by GST
+    // Search by GST
     await gstPage.searchGst(gstNumber);
     const gstResults = await gstPage.getSearchResults();
     console.log('GST Search Results:', gstResults);
     saveJSON('test-results', 'gst_results', gstResults);
 
-    // 🔹 Search by Name
+    //  Search by Name
     await gstPage.searchByName(companyName);
     const nameResults = await gstPage.getNameSearchResults();
     console.log('Name Search Results:', nameResults);

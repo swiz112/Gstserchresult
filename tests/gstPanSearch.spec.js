@@ -45,3 +45,4 @@ test('Search by PAN and capture GST details', async ({ page }) => {
   // Save data to a JSON file
   fs.writeFileSync('gst_pan_search_results.json', JSON.stringify(results, null, 2));
 });
+
